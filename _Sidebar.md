@@ -1,22 +1,10 @@
-## Getting Started
-
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
-
-## Migration Guide
-
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-
-## Communication
-
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
-
-## Information
-
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [1. SDK接入流程](#1-sdk接入流程)
+  * [1.2 权限申请](#12-权限申请)
+* [2. SDK使用](#2-sdk使用)
+  * [2.1 SDK初始化](#21-sdk初始化)
+  * [2.2 一键登录](#22-一键登录)
+  * [2.3 自定义授权界面的UI属性](#23-自定义授权界面的ui属性)
+  * [2.4 添加自定义登录方式](#24-添加自定义登录方式)
+  * [2.5 api](#25-api)
+  * [2.6 混淆keep规则](#26-混淆keep规则)
+  * [2.7 常见错误码](#27-常见错误码)
