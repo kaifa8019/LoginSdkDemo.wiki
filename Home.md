@@ -1,5 +1,3 @@
-[TOC]
-
 <font color="#ff0000">注意事项：</font>
 
 - <font color="#ff0000">使用一键登录需要用户打开蜂窝数据网络</font>
